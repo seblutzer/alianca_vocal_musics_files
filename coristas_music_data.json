@@ -77,7 +77,7 @@
         "range_min" : "A3",
         "range_max" : "A5",
         "voz_calculada" : "Soprano",
-        "voz_atribuida" : "Mezzo-soprano",
+        "voz_atribuida" : "Soprano",
         "vozes_recomendadas" : [ "Soprano", "Mezzo-soprano" ],
         "vozes_possiveis" : [ "Contralto" ]
       },
@@ -490,12 +490,12 @@
       },
       "solistas" : { },
       "voices" : {
-        "Soprano" : [ "Kátia Vanessa", "Paloma", "Juci" ],
+        "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-11-24 06:07:14"
+      "timestamp" : "2026-11-28 15:31:40"
     },
     "Michael Smith - Agnus Dei" : {
       "root" : "B",
