@@ -77,7 +77,7 @@
         "range_min" : "A3",
         "range_max" : "A5",
         "voz_calculada" : "Soprano",
-        "voz_atribuida" : "Soprano",
+        "voz_atribuida" : "Mezzo-soprano",
         "vozes_recomendadas" : [ "Soprano", "Mezzo-soprano" ],
         "vozes_possiveis" : [ "Contralto" ]
       },
@@ -457,13 +457,12 @@
         "Douglas Madoks" : [ "D3", "G4" ]
       },
       "voices" : {
-        "Soprano" : [ "Kátia Vanessa", "Paloma" ],
+        "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
-        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ],
-        "Mezzo-soprano" : [ "Juci" ]
+        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-11-24 08:18:40"
+      "timestamp" : "2026-11-29 12:40:18"
     },
     "Nova Voz - Enquanto Eu Viver" : {
       "root" : "D",
