@@ -125,7 +125,7 @@
         "range_min" : "E2",
         "range_max" : "E4",
         "voz_calculada" : "Barítono",
-        "voz_atribuida" : "Barítono",
+        "voz_atribuida" : "Tenor",
         "vozes_recomendadas" : [ "Barítono", "Baixo" ],
         "vozes_possiveis" : [ "Tenor" ]
       }
@@ -320,12 +320,14 @@
         "Dalva Lutzer" : [ "F3", "C5" ]
       },
       "voices" : {
-        "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
-        "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
-        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
+        "Soprano" : [ "Kátia Vanessa", "Paloma" ],
+        "Contralto" : [ "Miria", "Dalva Lutzer", "Elisângela Modro", "Georgia" ],
+        "Tenor" : [ "Eduardo Lutzer", "Douglas Madoks", "Alerson" ],
+        "Baixo" : [ "Eliseu", "João Paulo", "Willian Modro" ],
+        "Barítono" : [ "Jeremias" ],
+        "Mezzo-soprano" : [ "Andréia", "Juci" ]
       },
-      "timestamp" : "2026-11-29 16:03:47"
+      "timestamp" : "2026-06-06 02:40:39"
     },
     "Som e Louvor - O Lírio Ressurgiu" : {
       "root" : "E",
