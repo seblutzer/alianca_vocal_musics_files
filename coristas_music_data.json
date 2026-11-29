@@ -287,13 +287,12 @@
       },
       "solistas" : { },
       "voices" : {
-        "Soprano" : [ "Kátia Vanessa", "Paloma" ],
+        "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
-        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ],
-        "Mezzo-soprano" : [ "Juci" ]
+        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-11-26 21:05:10"
+      "timestamp" : "2026-11-29 10:48:19"
     },
     "Nova Voz - Digno é o Senhor" : {
       "root" : "F#",
