@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T14:34:23Z",
+  "lastUpdated": "2026-12-03T18:01:56Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -191,8 +191,8 @@
     "nova_voz_digno_e_o_senhor": {
       "author": "Nova Voz",
       "xml": {
-        "size": 577205,
-        "hash": "39071a2310e6c570d32eed19e33e7c3d69324ebb0e72700702eb676be0c67bdf"
+        "size": 683491,
+        "hash": "1006488113ee4a4eb76c9a2ff3473e428e75b675651ca169d5468854fd604e13"
       },
       "audio": {
         "size": 2652757,
