@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T06:47:10Z",
+  "lastUpdated": "2026-12-03T08:41:47Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -107,7 +107,7 @@
       "author": "Steve Green",
       "xml": {
         "size": 289948,
-        "hash": "56577e94c8a197bc43d8d793812093401e6e853d705e3b6d82d1548519d59062"
+        "hash": "d7246b324ec2b0532339be8e53f6858926eaa6069249e75720bfc88beac440a3"
       },
       "audio": {
         "size": 1612645,
@@ -116,7 +116,7 @@
       },
       "musicName": "Abraça a Cruz",
       "properties": {
-        "realDurationMin": "2.8363",
+        "realDurationMin": "2.8370",
         "offsetSeconds": "0.45"
       }
     },
