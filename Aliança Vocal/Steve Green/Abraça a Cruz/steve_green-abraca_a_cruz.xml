@@ -3216,10 +3216,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>60.6</per-minute>
+      <per-minute>60.0</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="60.6"/>
+    <sound tempo="60.0"/>
    </direction>
    <note>
     <pitch>
@@ -6608,10 +6608,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>60.6</per-minute>
+      <per-minute>60.0</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="60.6"/>
+    <sound tempo="60.0"/>
    </direction>
    <note>
     <pitch>
@@ -9825,10 +9825,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>60.6</per-minute>
+      <per-minute>60.0</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="60.6"/>
+    <sound tempo="60.0"/>
    </direction>
    <note>
     <rest/>
@@ -13097,10 +13097,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>60.6</per-minute>
+      <per-minute>60.0</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="60.6"/>
+    <sound tempo="60.0"/>
    </direction>
    <note>
     <rest/>
