@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T08:41:47Z",
+  "lastUpdated": "2026-12-03T12:25:40Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -174,8 +174,8 @@
     "prisma_brasil_agradece_ao_pai": {
       "author": "Prisma Brasil",
       "xml": {
-        "size": 428569,
-        "hash": "2090b71a58a1bff48dcc8e84dfd7b0e0e3b0fe40c7fcf66def8a3310d107bdd1"
+        "size": 427345,
+        "hash": "2c3c5ff55bc76320166572b4ca17e342129d77dc2cc2059d43ebd3133298b047"
       },
       "audio": {
         "size": 1822895,
@@ -184,7 +184,7 @@
       },
       "musicName": "Agradece ao Pai",
       "properties": {
-        "realDurationMin": "3.0589",
+        "realDurationMin": "3.0577",
         "offsetSeconds": "13.00"
       }
     },
