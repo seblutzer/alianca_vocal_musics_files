@@ -932,6 +932,10 @@
      <syllabic>middle</syllabic>
      <text>tre</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tré</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1414,6 +1418,10 @@
      <syllabic>middle</syllabic>
      <text>fes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>fés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1753,6 +1761,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Se</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Sê</text>
     </lyric>
    </note>
   </measure>
@@ -2407,6 +2419,10 @@
      <syllabic>middle</syllabic>
      <text>men</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>mên</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -2797,6 +2813,10 @@
      <syllabic>begin</syllabic>
      <text>e</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>é</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -2933,6 +2953,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -3101,10 +3125,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>56.2</per-minute>
+      <per-minute>57.8</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="56.2"/>
+    <sound tempo="57.8"/>
    </direction>
    <note>
     <rest/>
@@ -3160,6 +3184,10 @@
      <syllabic>end</syllabic>
      <text>ça_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssa_a</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3184,42 +3212,19 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <pitch>
      <step>D</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>down</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>4</octave>
-    </pitch>
-    <duration>512</duration>
-    <voice>1</voice>
-    <type>half</type>
-    <stem>down</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>4</octave>
-    </pitch>
-    <duration>384</duration>
+    <duration>1024</duration>
     <voice>1</voice>
     <type>quarter</type>
-    <dot/>
     <stem>down</stem>
     <staff>1</staff>
    </note>
@@ -3490,6 +3495,15 @@
   </measure>
   <!--============== Part: P1, Measure: 48 ==============-->
   <measure number="48" width="117">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="62.0"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -3500,15 +3514,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.0"/>
-   </direction>
   </measure>
  </part>
  <part id="P2">
@@ -4296,6 +4301,10 @@
      <syllabic>middle</syllabic>
      <text>tre</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tré</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4782,6 +4791,10 @@
      <syllabic>middle</syllabic>
      <text>fes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>fés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5125,6 +5138,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Se</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Sê</text>
     </lyric>
    </note>
   </measure>
@@ -5787,6 +5804,10 @@
      <syllabic>middle</syllabic>
      <text>men</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>mên</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -6182,6 +6203,10 @@
      <syllabic>begin</syllabic>
      <text>e</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>é</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -6320,6 +6345,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -6488,10 +6517,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>56.2</per-minute>
+      <per-minute>57.8</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="56.2"/>
+    <sound tempo="57.8"/>
    </direction>
    <note>
     <rest/>
@@ -6547,6 +6576,10 @@
      <syllabic>end</syllabic>
      <text>ça_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssa_a</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -6571,42 +6604,19 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <pitch>
      <step>D</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>down</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>4</octave>
-    </pitch>
-    <duration>512</duration>
-    <voice>1</voice>
-    <type>half</type>
-    <stem>down</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>4</octave>
-    </pitch>
-    <duration>384</duration>
+    <duration>1024</duration>
     <voice>1</voice>
     <type>quarter</type>
-    <dot/>
     <stem>down</stem>
     <staff>1</staff>
    </note>
@@ -6880,6 +6890,15 @@
   </measure>
   <!--============== Part: P2, Measure: 48 ==============-->
   <measure number="48" width="117">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="62.0"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -6890,15 +6909,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.0"/>
-   </direction>
   </measure>
  </part>
  <part id="P3">
@@ -7783,6 +7793,10 @@
      <syllabic>middle</syllabic>
      <text>tre</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tré</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -8508,6 +8522,10 @@
      <syllabic>begin</syllabic>
      <text>Se</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Sê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 24 ==============-->
@@ -9153,6 +9171,10 @@
      <syllabic>middle</syllabic>
      <text>men</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>mên</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9579,6 +9601,10 @@
      <syllabic>begin</syllabic>
      <text>e</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>é</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9776,10 +9802,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>56.2</per-minute>
+      <per-minute>57.8</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="56.2"/>
+    <sound tempo="57.8"/>
    </direction>
    <note>
     <rest/>
@@ -9795,10 +9821,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
@@ -10149,6 +10175,15 @@
   </measure>
   <!--============== Part: P3, Measure: 48 ==============-->
   <measure number="48" width="117">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="62.0"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -10159,15 +10194,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.0"/>
-   </direction>
   </measure>
  </part>
  <part id="P4">
@@ -11052,6 +11078,10 @@
      <syllabic>middle</syllabic>
      <text>tre</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tré</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -11768,6 +11798,10 @@
      <syllabic>begin</syllabic>
      <text>Se</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Sê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 24 ==============-->
@@ -12411,6 +12445,10 @@
      <syllabic>middle</syllabic>
      <text>men</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>mên</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -12836,6 +12874,10 @@
      <syllabic>begin</syllabic>
      <text>e</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>é</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -13032,10 +13074,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>56.2</per-minute>
+      <per-minute>57.8</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="56.2"/>
+    <sound tempo="57.8"/>
    </direction>
    <note>
     <rest/>
@@ -13051,10 +13093,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
@@ -13408,6 +13450,15 @@
   </measure>
   <!--============== Part: P4, Measure: 48 ==============-->
   <measure number="48" width="117">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="62.0"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -13418,15 +13469,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.0"/>
-   </direction>
   </measure>
  </part>
 </score-partwise>
