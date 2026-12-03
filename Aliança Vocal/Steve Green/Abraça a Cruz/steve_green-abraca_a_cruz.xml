@@ -224,10 +224,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
@@ -464,6 +464,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>tre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tré</text>
     </lyric>
    </note>
    <note>
@@ -3589,10 +3593,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
@@ -6984,10 +6988,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
@@ -10269,10 +10273,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>62.0</per-minute>
+      <per-minute>61.6</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="62.0"/>
+    <sound tempo="61.6"/>
    </direction>
    <note>
     <rest/>
