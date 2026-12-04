@@ -433,6 +433,10 @@
      <syllabic>single</syllabic>
      <text>voz</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vóz</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4108,6 +4112,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -4233,6 +4241,10 @@
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -4742,6 +4754,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -5988,6 +6004,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -6109,6 +6129,10 @@
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -7083,6 +7107,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>el</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
     </lyric>
    </note>
   </measure>
@@ -9018,6 +9046,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -9143,6 +9175,10 @@
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -9648,6 +9684,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -10876,6 +10916,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -10997,6 +11041,10 @@
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -11975,6 +12023,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 98 ==============-->
@@ -12729,6 +12781,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -14002,6 +14058,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -14126,6 +14186,10 @@
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -14479,6 +14543,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -15733,6 +15801,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -15992,6 +16064,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Be</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Bê</text>
     </lyric>
    </note>
   </measure>
@@ -16919,6 +16995,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 98 ==============-->
@@ -17637,6 +17717,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -18914,6 +18998,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -19038,6 +19126,10 @@
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>céu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
@@ -19391,6 +19483,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
    <note>
@@ -20553,6 +20649,10 @@
      <syllabic>end</syllabic>
      <text>el</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -20812,6 +20912,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Be</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Bê</text>
     </lyric>
    </note>
   </measure>
@@ -21670,6 +21774,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>el</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>él</text>
     </lyric>
    </note>
   </measure>
