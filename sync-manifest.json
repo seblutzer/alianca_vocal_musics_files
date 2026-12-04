@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T09:25:06Z",
+  "lastUpdated": "2026-12-04T10:30:39Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -55,8 +55,8 @@
     "prisma_brasil_meu_lar": {
       "author": "Prisma Brasil",
       "xml": {
-        "size": 654410,
-        "hash": "0d0a8e486a7e54b0a2a3b62ab59c4df44484f40cccd706fa324c9ed30055d98d"
+        "size": 659114,
+        "hash": "ec545d582db9098e1c9d743280ba673fdee8833a6e851c997e9ef2724be5a6dc"
       },
       "audio": {
         "size": 2332508,
