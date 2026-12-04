@@ -1372,6 +1372,10 @@
      <syllabic>single</syllabic>
      <text>quer</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>quér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1459,6 +1463,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -1756,6 +1764,10 @@
      <syllabic>begin</syllabic>
      <text>for</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>fór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1891,6 +1903,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
     </lyric>
    </note>
    <note>
@@ -2548,6 +2564,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -4047,6 +4067,10 @@
      <syllabic>end</syllabic>
      <text>or</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ór</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -4156,6 +4180,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -5257,6 +5285,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5923,6 +5955,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>mes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>més</text>
     </lyric>
    </note>
    <note>
@@ -6705,6 +6741,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7245,6 +7285,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -9051,6 +9095,10 @@
      <syllabic>single</syllabic>
      <text>quer</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>quér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9138,6 +9186,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -9437,6 +9489,10 @@
      <syllabic>begin</syllabic>
      <text>for</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>fór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9572,6 +9628,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
     </lyric>
    </note>
    <note>
@@ -10233,6 +10293,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -11742,6 +11806,10 @@
      <syllabic>end</syllabic>
      <text>or</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ór</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -11851,6 +11919,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -12958,6 +13030,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -13630,6 +13706,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>mes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>més</text>
     </lyric>
    </note>
    <note>
@@ -14415,6 +14495,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -14957,6 +15041,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -16773,6 +16861,10 @@
      <syllabic>single</syllabic>
      <text>quer</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>quér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -16860,6 +16952,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -17159,6 +17255,10 @@
      <syllabic>begin</syllabic>
      <text>for</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>fór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -17294,6 +17394,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
     </lyric>
    </note>
    <note>
@@ -17965,6 +18069,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -19506,6 +19614,10 @@
      <syllabic>end</syllabic>
      <text>or</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ór</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -19615,6 +19727,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -20732,6 +20848,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -21757,6 +21877,10 @@
      <syllabic>middle</syllabic>
      <text>mes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>més</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -22544,6 +22668,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -24723,6 +24851,10 @@
      <syllabic>single</syllabic>
      <text>quer</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>quér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -24810,6 +24942,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -25109,6 +25245,10 @@
      <syllabic>begin</syllabic>
      <text>for</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>fór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -25244,6 +25384,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
     </lyric>
    </note>
    <note>
@@ -25905,6 +26049,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
@@ -27436,6 +27584,10 @@
      <syllabic>end</syllabic>
      <text>or</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ór</text>
+    </lyric>
    </note>
    <note>
     <rest/>
@@ -27545,6 +27697,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>bre</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>bré</text>
     </lyric>
    </note>
    <note>
@@ -28652,6 +28808,10 @@
      <syllabic>middle</syllabic>
      <text>pe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -29682,6 +29842,10 @@
      <syllabic>middle</syllabic>
      <text>mes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>més</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -30468,6 +30632,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>pé</text>
     </lyric>
    </note>
    <note>
