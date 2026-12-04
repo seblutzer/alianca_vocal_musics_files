@@ -880,6 +880,10 @@
      <syllabic>begin</syllabic>
      <text>se</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -992,6 +996,10 @@
      <syllabic>single</syllabic>
      <text>Sem</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>ssem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1023,6 +1031,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>sem</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>ssem</text>
     </lyric>
    </note>
    <note>
@@ -1838,6 +1850,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -2118,6 +2134,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -2314,6 +2334,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -3353,6 +3377,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3496,6 +3524,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pê</text>
     </lyric>
    </note>
    <note>
@@ -3718,6 +3750,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -3999,6 +4035,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4195,6 +4235,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -4592,6 +4636,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -5137,6 +5185,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5238,6 +5290,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -7532,6 +7588,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7675,6 +7735,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pê</text>
     </lyric>
    </note>
    <note>
@@ -7900,6 +7964,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -8183,6 +8251,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -8379,6 +8451,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -8781,6 +8857,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9136,6 +9216,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -9598,6 +9682,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9701,6 +9789,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -12090,6 +12182,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -12234,6 +12330,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pê</text>
     </lyric>
    </note>
    <note>
@@ -12472,6 +12572,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -12756,6 +12860,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -12966,6 +13074,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -13373,6 +13485,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -13739,6 +13855,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -14212,6 +14332,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -14315,6 +14439,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -16583,6 +16711,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -16722,6 +16854,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pe</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pê</text>
     </lyric>
    </note>
    <note>
@@ -16943,6 +17079,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -17220,6 +17360,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -17414,6 +17558,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -17819,6 +17967,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -18174,6 +18326,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -18636,6 +18792,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -18739,6 +18899,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -21013,6 +21177,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -21298,6 +21466,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -21582,6 +21754,10 @@
      <syllabic>begin</syllabic>
      <text>por</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>pór</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -21742,6 +21918,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -22144,6 +22324,10 @@
      <syllabic>middle</syllabic>
      <text>zes</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -22419,6 +22603,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
@@ -22848,6 +23036,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>cé</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -22951,6 +23143,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>zes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>zés</text>
     </lyric>
    </note>
    <note>
