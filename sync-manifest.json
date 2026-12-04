@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:50:39Z",
+  "lastUpdated": "2026-12-04T09:25:06Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -208,8 +208,8 @@
     "adoradores_4_levanto_a_cruz": {
       "author": "Adoradores 4",
       "xml": {
-        "size": 569828,
-        "hash": "1ae7db091c05f4ec24992c8c388623fdbf359d1205e73891fc2e799227f36b87"
+        "size": 569037,
+        "hash": "e7ad6942e4fff1313a02b907b9decd0513b22e213f3ccd4ffbb0f1c5c8cff299"
       },
       "audio": {
         "size": 2748926,
@@ -218,7 +218,7 @@
       },
       "musicName": "Levanto a Cruz",
       "properties": {
-        "realDurationMin": "5.0654",
+        "realDurationMin": "5.0652",
         "offsetSeconds": "1.33"
       }
     }
