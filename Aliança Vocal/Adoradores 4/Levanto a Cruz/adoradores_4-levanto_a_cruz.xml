@@ -841,6 +841,10 @@
      <syllabic>begin</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 14 ==============-->
@@ -2193,10 +2197,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>70.0</per-minute>
+      <per-minute>71.2</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="70.0"/>
+    <sound tempo="71.2"/>
    </direction>
    <note>
     <pitch>
@@ -2692,6 +2696,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
   </measure>
@@ -7571,6 +7579,10 @@
      <syllabic>begin</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 14 ==============-->
@@ -8935,10 +8947,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>70.0</per-minute>
+      <per-minute>71.2</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="70.0"/>
+    <sound tempo="71.2"/>
    </direction>
    <note>
     <pitch>
@@ -9436,6 +9448,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
   </measure>
@@ -14129,9 +14145,9 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14141,23 +14157,12 @@
    </note>
    <note>
     <pitch>
-     <step>B</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14167,40 +14172,18 @@
    </note>
    <note>
     <pitch>
-     <step>A</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>G</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>fez</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>G</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <pitch>
@@ -14256,27 +14239,15 @@
      <step>D</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>320</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>mem,</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>192</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <dot/>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <rest/>
@@ -14305,9 +14276,9 @@
      <step>D</step>
      <octave>3</octave>
     </pitch>
-    <duration>64</duration>
+    <duration>107</duration>
     <voice>1</voice>
-    <type>16th</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14320,9 +14291,9 @@
      <step>E</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14587,9 +14558,9 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14599,23 +14570,12 @@
    </note>
    <note>
     <pitch>
-     <step>B</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -14625,40 +14585,18 @@
    </note>
    <note>
     <pitch>
-     <step>A</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>G</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ten</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>G</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <pitch>
@@ -15877,10 +15815,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>70.0</per-minute>
+      <per-minute>71.2</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="70.0"/>
+    <sound tempo="71.2"/>
    </direction>
    <note>
     <pitch>
@@ -16378,6 +16316,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
   </measure>
@@ -20791,9 +20733,9 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -20803,23 +20745,12 @@
    </note>
    <note>
     <pitch>
-     <step>B</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -20829,40 +20760,18 @@
    </note>
    <note>
     <pitch>
-     <step>A</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>G</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>fez</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>G</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <pitch>
@@ -20918,27 +20827,15 @@
      <step>D</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>320</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>mem,</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>D</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>192</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <dot/>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <rest/>
@@ -20967,9 +20864,9 @@
      <step>D</step>
      <octave>3</octave>
     </pitch>
-    <duration>64</duration>
+    <duration>107</duration>
     <voice>1</voice>
-    <type>16th</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -20982,9 +20879,9 @@
      <step>E</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -21249,9 +21146,9 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -21261,23 +21158,12 @@
    </note>
    <note>
     <pitch>
-     <step>B</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -21287,40 +21173,18 @@
    </note>
    <note>
     <pitch>
-     <step>A</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>G</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>256</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>ten</text>
     </lyric>
-   </note>
-   <note>
-    <pitch>
-     <step>G</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>128</duration>
-    <voice>1</voice>
-    <type>eighth</type>
-    <stem>up</stem>
-    <staff>1</staff>
    </note>
    <note>
     <pitch>
@@ -22539,10 +22403,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>70.0</per-minute>
+      <per-minute>71.2</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="70.0"/>
+    <sound tempo="71.2"/>
    </direction>
    <note>
     <pitch>
@@ -23040,6 +22904,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ter</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>tér</text>
     </lyric>
    </note>
   </measure>
