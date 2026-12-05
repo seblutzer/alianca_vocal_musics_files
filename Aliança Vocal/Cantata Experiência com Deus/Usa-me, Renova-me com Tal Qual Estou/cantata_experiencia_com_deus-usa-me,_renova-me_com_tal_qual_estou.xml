@@ -822,6 +822,10 @@
      <syllabic>middle</syllabic>
      <text>go</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gó</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4454,6 +4458,10 @@
      <syllabic>middle</syllabic>
      <text>go</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gó</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7950,6 +7958,10 @@
      <syllabic>middle</syllabic>
      <text>go</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gó</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -11319,6 +11331,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>go</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gó</text>
     </lyric>
    </note>
    <note>
