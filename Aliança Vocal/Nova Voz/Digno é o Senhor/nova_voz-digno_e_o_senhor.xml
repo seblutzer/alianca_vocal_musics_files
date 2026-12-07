@@ -6707,6 +6707,45 @@
   </measure>
   <!--============== Part: P1, Measure: 104 ==============-->
   <measure number="104" width="126">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>256</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>512</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.3</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>768</offset>
+    <sound tempo="62.3"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -6717,15 +6756,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.3</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.3"/>
-   </direction>
   </measure>
  </part>
  <part id="P2">
@@ -12879,6 +12909,45 @@
   </measure>
   <!--============== Part: P2, Measure: 104 ==============-->
   <measure number="104" width="126">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>256</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>512</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.3</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>768</offset>
+    <sound tempo="62.3"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -12889,15 +12958,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.3</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.3"/>
-   </direction>
   </measure>
  </part>
  <part id="P3">
@@ -19095,6 +19155,45 @@
   </measure>
   <!--============== Part: P3, Measure: 104 ==============-->
   <measure number="104" width="126">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>256</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>512</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.3</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>768</offset>
+    <sound tempo="62.3"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -19105,15 +19204,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.3</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.3"/>
-   </direction>
   </measure>
  </part>
  <part id="P4">
@@ -25368,6 +25458,45 @@
   </measure>
   <!--============== Part: P4, Measure: 104 ==============-->
   <measure number="104" width="126">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>256</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>512</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.3</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>768</offset>
+    <sound tempo="62.3"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -25378,15 +25507,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.3</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.3"/>
-   </direction>
   </measure>
  </part>
  <part id="P5">
@@ -31619,6 +31739,45 @@
   </measure>
   <!--============== Part: P5, Measure: 104 ==============-->
   <measure number="104" width="126">
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>256</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>60.0</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>512</offset>
+    <sound tempo="60.0"/>
+   </direction>
+   <direction placement="above">
+    <direction-type>
+     <metronome>
+      <beat-unit>quarter</beat-unit>
+      <per-minute>62.3</per-minute>
+     </metronome>
+    </direction-type>
+    <offset>768</offset>
+    <sound tempo="62.3"/>
+   </direction>
    <note>
     <rest/>
     <duration>1024</duration>
@@ -31629,15 +31788,6 @@
    <barline>
     <bar-style>light-heavy</bar-style>
    </barline>
-   <direction placement="above">
-    <direction-type>
-     <metronome>
-      <beat-unit>quarter</beat-unit>
-      <per-minute>62.3</per-minute>
-     </metronome>
-    </direction-type>
-    <sound tempo="62.3"/>
-   </direction>
   </measure>
  </part>
 </score-partwise>
