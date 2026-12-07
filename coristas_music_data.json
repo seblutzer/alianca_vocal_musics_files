@@ -186,7 +186,7 @@
         }
       },
       "solistas" : {
-        "Paloma" : [ "F#3", "G#4" ]
+        "Dalva Lutzer" : [ "F#3", "G#4" ]
       },
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
@@ -194,7 +194,7 @@
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-12-04 13:17:59"
+      "timestamp" : "2026-12-07 13:46:33"
     },
     "Prisma Brasil - Meu Lar" : {
       "root" : "C#",
