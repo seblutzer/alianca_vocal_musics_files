@@ -3426,6 +3426,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4082,9 +4086,9 @@
      <step>F</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -4097,9 +4101,9 @@
      <step>F</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>171</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -9010,6 +9014,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9683,9 +9691,9 @@
      <alter>1</alter>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -9698,9 +9706,9 @@
      <step>A</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>171</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -15240,6 +15248,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15912,9 +15924,9 @@
      <step>F</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -15927,9 +15939,9 @@
      <step>F</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>171</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -21467,6 +21479,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -22141,9 +22157,9 @@
      <step>D</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -22156,9 +22172,9 @@
      <step>C</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>171</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -27770,6 +27786,10 @@
      <syllabic>middle</syllabic>
      <text>ce</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -28444,9 +28464,9 @@
      <step>D</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>85</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
@@ -28459,9 +28479,9 @@
      <step>C</step>
      <octave>4</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>171</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>quarter</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
