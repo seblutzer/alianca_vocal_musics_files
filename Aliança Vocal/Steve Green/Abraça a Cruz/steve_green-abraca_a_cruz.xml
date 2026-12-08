@@ -302,6 +302,10 @@
      <syllabic>end</syllabic>
      <text>ça_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssa</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 5 ==============-->
@@ -773,6 +777,10 @@
      <syllabic>middle</syllabic>
      <text>ça_o_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>ssuá</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 14 ==============-->
@@ -920,6 +928,10 @@
      <syllabic>begin</syllabic>
      <text>se_en</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>siem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -954,6 +966,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>gue_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiá</text>
     </lyric>
    </note>
   </measure>
@@ -1285,6 +1301,10 @@
      <syllabic>middle</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1593,6 +1613,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>nes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>nés</text>
     </lyric>
    </note>
    <note>
@@ -2076,6 +2100,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>e_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>iá</text>
     </lyric>
    </note>
    <note>
@@ -2641,6 +2669,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>vem</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêm</text>
     </lyric>
    </note>
    <note>
@@ -4142,6 +4174,10 @@
      <syllabic>middle</syllabic>
      <text>ça_o_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>ssuá</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 14 ==============-->
@@ -4289,6 +4325,10 @@
      <syllabic>begin</syllabic>
      <text>se_en</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>siem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4323,6 +4363,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>gue_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiá</text>
     </lyric>
    </note>
   </measure>
@@ -4656,6 +4700,10 @@
      <syllabic>middle</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4968,6 +5016,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>nes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>nés</text>
     </lyric>
    </note>
    <note>
@@ -5461,6 +5513,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>e_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>iá</text>
     </lyric>
    </note>
    <note>
@@ -6031,6 +6087,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>vem</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêm</text>
     </lyric>
    </note>
    <note>
@@ -7369,6 +7429,10 @@
      <syllabic>begin</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7635,6 +7699,10 @@
      <syllabic>middle</syllabic>
      <text>ça_o_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>ssuá</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 14 ==============-->
@@ -7781,6 +7849,10 @@
      <syllabic>begin</syllabic>
      <text>se_en</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>siem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7815,6 +7887,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>gue_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiá</text>
     </lyric>
    </note>
   </measure>
@@ -8136,6 +8212,10 @@
      <syllabic>middle</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -8356,6 +8436,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>nes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>nés</text>
     </lyric>
    </note>
    <note>
@@ -8825,6 +8909,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>e_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>iá</text>
     </lyric>
    </note>
    <note>
@@ -9404,6 +9492,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>vem</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêm</text>
     </lyric>
    </note>
    <note>
@@ -10654,6 +10746,10 @@
      <syllabic>begin</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -10920,6 +11016,10 @@
      <syllabic>middle</syllabic>
      <text>ça_o_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>ssuá</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 14 ==============-->
@@ -11066,6 +11166,10 @@
      <syllabic>begin</syllabic>
      <text>se_en</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>siem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -11100,6 +11204,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>gue_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiá</text>
     </lyric>
    </note>
   </measure>
@@ -11421,6 +11529,10 @@
      <syllabic>middle</syllabic>
      <text>ter</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tér</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -11630,6 +11742,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>nes</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>nés</text>
     </lyric>
    </note>
    <note>
@@ -12100,6 +12216,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>e_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>iá</text>
     </lyric>
    </note>
    <note>
@@ -12677,6 +12797,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>vem</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêm</text>
     </lyric>
    </note>
    <note>
