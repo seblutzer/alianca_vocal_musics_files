@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T05:37:48Z",
+  "lastUpdated": "2026-12-08T06:23:15Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -89,8 +89,8 @@
     "nova_voz_enquanto_eu_viver": {
       "author": "Nova Voz",
       "xml": {
-        "size": 714121,
-        "hash": "1d0080a67cd03214c8575b4e2defd08c7c85c503fac91508e0acb78ed5fb15ff"
+        "size": 716273,
+        "hash": "6a000b8466d63a5c23c1bda3e6306d16a885304da247802c3bd2a48274cf3870"
       },
       "audio": {
         "size": 2645469,
