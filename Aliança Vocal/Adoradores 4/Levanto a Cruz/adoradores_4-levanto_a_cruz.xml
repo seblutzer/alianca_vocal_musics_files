@@ -1026,6 +1026,10 @@
      <syllabic>begin</syllabic>
      <text>pros</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>prós</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1938,6 +1942,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -2892,6 +2900,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pros</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>prós</text>
     </lyric>
    </note>
    <note>
@@ -3849,6 +3861,10 @@
      <syllabic>single</syllabic>
      <text>vez.</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêz.</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 50 ==============-->
@@ -4532,6 +4548,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -5400,6 +5420,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -8676,6 +8700,10 @@
      <syllabic>middle</syllabic>
      <text>to_al</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9635,6 +9663,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pros</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>prós</text>
     </lyric>
    </note>
    <note>
@@ -10596,6 +10628,10 @@
      <syllabic>single</syllabic>
      <text>vez.</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêz.</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 50 ==============-->
@@ -11283,6 +11319,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -12155,6 +12195,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -15533,6 +15577,10 @@
      <syllabic>middle</syllabic>
      <text>to_al</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -16492,6 +16540,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pros</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>prós</text>
     </lyric>
    </note>
    <note>
@@ -17464,6 +17516,10 @@
      <syllabic>single</syllabic>
      <text>vez.</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêz.</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 50 ==============-->
@@ -18140,6 +18196,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -19012,6 +19072,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -22110,6 +22174,10 @@
      <syllabic>middle</syllabic>
      <text>to_al</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -23069,6 +23137,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pros</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>prós</text>
     </lyric>
    </note>
    <note>
@@ -24041,6 +24113,10 @@
      <syllabic>single</syllabic>
      <text>vez.</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>vêz.</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 50 ==============-->
@@ -24717,6 +24793,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
@@ -25589,6 +25669,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_al</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuál</text>
     </lyric>
    </note>
    <note>
