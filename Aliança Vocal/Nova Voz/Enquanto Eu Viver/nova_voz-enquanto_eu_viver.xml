@@ -2950,6 +2950,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5857,6 +5861,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7580,6 +7588,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
     </lyric>
    </note>
   </measure>
@@ -11338,6 +11350,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -14281,6 +14297,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -16012,6 +16032,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
     </lyric>
    </note>
   </measure>
@@ -19319,6 +19343,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -20476,14 +20504,29 @@
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
-     <text>é_o</text>
+     <text>é</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>A</step>
+     <octave>3</octave>
+    </pitch>
+    <duration>64</duration>
+    <voice>1</voice>
+    <type>16th</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>o</text>
     </lyric>
    </note>
   </measure>
@@ -20719,6 +20762,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>em</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>eim</text>
     </lyric>
    </note>
   </measure>
@@ -22477,6 +22524,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -24222,6 +24273,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
     </lyric>
    </note>
   </measure>
@@ -27546,6 +27601,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -28703,14 +28762,29 @@
      <step>A</step>
      <octave>3</octave>
     </pitch>
-    <duration>128</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>eighth</type>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
-     <text>é_o</text>
+     <text>é</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>A</step>
+     <octave>3</octave>
+    </pitch>
+    <duration>64</duration>
+    <voice>1</voice>
+    <type>16th</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>o</text>
     </lyric>
    </note>
   </measure>
@@ -28946,6 +29020,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>em</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>eim</text>
     </lyric>
    </note>
   </measure>
@@ -30704,6 +30782,10 @@
      <syllabic>middle</syllabic>
      <text>to_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -32449,6 +32531,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>to_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>tuá</text>
     </lyric>
    </note>
   </measure>
