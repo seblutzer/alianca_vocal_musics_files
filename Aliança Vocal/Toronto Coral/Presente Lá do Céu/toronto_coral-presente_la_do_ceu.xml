@@ -4714,6 +4714,10 @@
      <syllabic>begin</syllabic>
      <text>o_E</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>uê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 52 ==============-->
@@ -4775,6 +4779,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>no_ha</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>nuá</text>
     </lyric>
    </note>
    <note>
@@ -5022,6 +5030,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -9644,6 +9656,10 @@
      <syllabic>begin</syllabic>
      <text>o_E</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>uê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 52 ==============-->
@@ -9705,6 +9721,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>no_ha</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>nuá</text>
     </lyric>
    </note>
    <note>
@@ -9938,6 +9958,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -14502,6 +14526,10 @@
      <syllabic>begin</syllabic>
      <text>o_E</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>uê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 52 ==============-->
@@ -14563,6 +14591,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>no_ha</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>nuá</text>
     </lyric>
    </note>
    <note>
@@ -14786,6 +14818,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -19442,6 +19478,10 @@
      <syllabic>begin</syllabic>
      <text>o_E</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>uê</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P5, Measure: 52 ==============-->
@@ -19503,6 +19543,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>no_ha</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>nuá</text>
     </lyric>
    </note>
    <note>
@@ -19726,6 +19770,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>ce</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>cé</text>
     </lyric>
    </note>
    <note>
@@ -22051,16 +22099,22 @@
      <alter>1</alter>
      <octave>3</octave>
     </pitch>
-    <duration>768</duration>
+    <duration>512</duration>
     <voice>1</voice>
     <type>half</type>
-    <dot/>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>céu</text>
     </lyric>
+   </note>
+   <note>
+    <rest/>
+    <duration>256</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <staff>1</staff>
    </note>
   </measure>
   <!--============== Part: P5, Measure: 105 ==============-->
@@ -22080,16 +22134,26 @@
      <alter>1</alter>
      <octave>3</octave>
     </pitch>
-    <duration>768</duration>
+    <duration>512</duration>
     <voice>1</voice>
     <type>half</type>
-    <dot/>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>do</text>
     </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>F</step>
+     <octave>3</octave>
+    </pitch>
+    <duration>256</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
    </note>
   </measure>
   <!--============== Part: P5, Measure: 106 ==============-->
@@ -22105,23 +22169,13 @@
    </direction>
    <note>
     <pitch>
-     <step>F</step>
-     <octave>3</octave>
-    </pitch>
-    <duration>256</duration>
-    <voice>1</voice>
-    <type>quarter</type>
-    <stem>up</stem>
-    <staff>1</staff>
-   </note>
-   <note>
-    <pitch>
      <step>G</step>
      <octave>3</octave>
     </pitch>
-    <duration>512</duration>
+    <duration>768</duration>
     <voice>1</voice>
     <type>half</type>
+    <dot/>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
