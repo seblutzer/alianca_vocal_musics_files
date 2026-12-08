@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-08T08:55:04Z",
+  "lastUpdated": "2026-12-08T13:46:15Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
       "xml": {
-        "size": 661969,
-        "hash": "93527ddfeef3c7436853b1b08070c8aff461719919c19df2a44acca49d1c4417"
+        "size": 657593,
+        "hash": "7157c36cfdfb9a7a45bca9ea48dfeceed7fa4461fc3a2ba308548e47aafc767e"
       },
       "audio": {
         "size": 2375255,
@@ -14,7 +14,7 @@
       },
       "musicName": "O Lírio Ressurgiu",
       "properties": {
-        "realDurationMin": "4.7260",
+        "realDurationMin": "4.7119",
         "offsetSeconds": "2.90"
       }
     },
