@@ -1063,6 +1063,10 @@
      <syllabic>single</syllabic>
      <text>Quem</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>Quéim</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1137,6 +1141,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>pen</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>péim</text>
     </lyric>
    </note>
    <note>
@@ -2101,10 +2109,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -3013,6 +3021,10 @@
      <syllabic>end</syllabic>
      <text>gue_o</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiu</text>
+    </lyric>
    </note>
   </measure>
   <measure number="46" width="226">
@@ -3079,6 +3091,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>de_ou</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>djiou</text>
     </lyric>
    </note>
    <note>
@@ -3149,6 +3165,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ce_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssiá</text>
     </lyric>
    </note>
    <note>
@@ -3491,6 +3511,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -3693,6 +3717,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3707,6 +3735,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -3758,15 +3790,30 @@
      <alter>1</alter>
      <octave>3</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>G</step>
+     <alter>1</alter>
+     <octave>3</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -3799,6 +3846,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
   </measure>
@@ -5355,10 +5406,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <pitch>
@@ -5448,6 +5499,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>mas,</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>maz</text>
     </lyric>
    </note>
   </measure>
@@ -5718,6 +5773,10 @@
      <syllabic>middle</syllabic>
      <text>ten</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>téim</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5937,6 +5996,10 @@
      <syllabic>begin</syllabic>
      <text>de_ou</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>djou</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5996,6 +6059,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ce_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssiá</text>
     </lyric>
    </note>
    <note>
@@ -6846,6 +6913,10 @@
      <syllabic>end</syllabic>
      <text>gue_o</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiu</text>
+    </lyric>
    </note>
   </measure>
   <measure number="46" width="226">
@@ -6911,6 +6982,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>de_ou</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>djiou</text>
     </lyric>
    </note>
    <note>
@@ -6985,6 +7060,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ce_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssiá</text>
     </lyric>
    </note>
    <note>
@@ -7330,6 +7409,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -7536,6 +7619,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7550,6 +7637,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -7602,15 +7693,29 @@
      <step>E</step>
      <octave>4</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>E</step>
+     <octave>4</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>down</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -7645,6 +7750,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
   </measure>
@@ -8993,10 +9102,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -9370,6 +9479,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ge,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>jêu</text>
     </lyric>
    </note>
    <note>
@@ -9760,6 +9873,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ru_êu</text>
     </lyric>
    </note>
   </measure>
@@ -10799,6 +10916,10 @@
      <syllabic>end</syllabic>
      <text>gue_o</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guiu</text>
+    </lyric>
    </note>
   </measure>
   <measure number="46" width="226">
@@ -10864,6 +10985,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>de_ou</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>djiou</text>
     </lyric>
    </note>
    <note>
@@ -10937,6 +11062,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ce_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ssiá</text>
     </lyric>
    </note>
    <note>
@@ -11284,6 +11413,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -11491,6 +11624,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -11506,6 +11643,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -11559,15 +11700,29 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>B</step>
+     <octave>3</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -11601,6 +11756,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
   </measure>
@@ -13039,10 +13198,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -14745,6 +14904,10 @@
      <syllabic>end</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15247,6 +15410,10 @@
     <type>eighth</type>
     <stem>up</stem>
     <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>oh,</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15462,6 +15629,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -15667,6 +15838,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15681,6 +15856,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -15733,15 +15912,33 @@
      <step>E</step>
      <octave>4</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>down</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guim</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>E</step>
+     <octave>4</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>down</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -15775,6 +15972,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
    <note>
@@ -17070,10 +17271,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -18769,6 +18970,10 @@
      <syllabic>end</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -19302,6 +19507,10 @@
     <type>eighth</type>
     <stem>up</stem>
     <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>oh,</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -19516,6 +19725,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -19724,6 +19937,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -19739,6 +19956,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -19792,15 +20013,33 @@
      <step>B</step>
      <octave>3</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guim</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>B</step>
+     <octave>3</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -19833,6 +20072,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
    <note>
@@ -21141,10 +21384,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -22827,6 +23070,10 @@
      <syllabic>end</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -23334,6 +23581,10 @@
     <type>eighth</type>
     <stem>up</stem>
     <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>oh,</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -23549,6 +23800,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -23751,6 +24006,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -23765,6 +24024,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -23818,15 +24081,34 @@
      <alter>1</alter>
      <octave>3</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>guim</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>G</step>
+     <alter>1</alter>
+     <octave>3</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -23858,6 +24140,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
    <note>
@@ -25151,10 +25437,10 @@
     <direction-type>
      <metronome>
       <beat-unit>quarter</beat-unit>
-      <per-minute>75.0</per-minute>
+      <per-minute>74.9</per-minute>
      </metronome>
     </direction-type>
-    <sound tempo="75.0"/>
+    <sound tempo="74.9"/>
    </direction>
    <note>
     <rest/>
@@ -26848,6 +27134,10 @@
      <syllabic>end</syllabic>
      <text>do_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>duá</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -27354,6 +27644,10 @@
     <type>eighth</type>
     <stem>up</stem>
     <staff>1</staff>
+    <lyric number="1">
+     <syllabic>single</syllabic>
+     <text>oh,</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -27569,6 +27863,10 @@
      <syllabic>begin</syllabic>
      <text>mor</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mór</text>
+    </lyric>
    </note>
   </measure>
   <measure number="51" width="567">
@@ -27771,6 +28069,10 @@
      <syllabic>end</syllabic>
      <text>je_Eu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ji_eu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -27785,6 +28087,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Me_en</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>mim</text>
     </lyric>
    </note>
   </measure>
@@ -27838,15 +28144,30 @@
      <alter>1</alter>
      <octave>3</octave>
     </pitch>
-    <duration>384</duration>
+    <duration>64</duration>
     <voice>1</voice>
-    <type>quarter</type>
-    <dot/>
+    <type>16th</type>
     <stem>up</stem>
     <staff>1</staff>
     <lyric number="1">
      <syllabic>end</syllabic>
-     <text>go_in</text>
+     <text>go</text>
+    </lyric>
+   </note>
+   <note>
+    <pitch>
+     <step>G</step>
+     <alter>1</alter>
+     <octave>3</octave>
+    </pitch>
+    <duration>320</duration>
+    <voice>1</voice>
+    <type>quarter</type>
+    <stem>up</stem>
+    <staff>1</staff>
+    <lyric number="1">
+     <syllabic>begin</syllabic>
+     <text>in</text>
     </lyric>
    </note>
    <note>
@@ -27878,6 +28199,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro,_Eu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>'ruêuu</text>
     </lyric>
    </note>
    <note>
