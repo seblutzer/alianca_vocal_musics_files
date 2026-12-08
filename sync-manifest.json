@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T14:46:48Z",
+  "lastUpdated": "2026-12-08T16:08:05Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -72,8 +72,8 @@
     "vocal_livre_quem_de_nos": {
       "author": "Vocal Livre",
       "xml": {
-        "size": 605837,
-        "hash": "be1c62f8df809d7a5b1fa1e2eeca4b077e0d22fca4b543ced63b283449a5e384"
+        "size": 614011,
+        "hash": "78120492336cda3cd5aa7cd5651c2867702d6066ca6558502024704ba39d9291"
       },
       "audio": {
         "size": 2510171,
@@ -82,7 +82,7 @@
       },
       "musicName": "Quem de Nós",
       "properties": {
-        "realDurationMin": "4.8000",
+        "realDurationMin": "4.8001",
         "offsetSeconds": "3.20"
       }
     },
