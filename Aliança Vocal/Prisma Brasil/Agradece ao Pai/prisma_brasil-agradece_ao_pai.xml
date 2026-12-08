@@ -484,6 +484,10 @@
      <syllabic>end</syllabic>
      <text>ver</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>vêr</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 8 ==============-->
@@ -729,6 +733,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>do_ao</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>dual</text>
     </lyric>
    </note>
    <note>
@@ -1580,6 +1588,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>preen</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
     </lyric>
    </note>
    <note>
@@ -3315,6 +3327,10 @@
      <syllabic>middle</syllabic>
      <text>preen</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -4507,6 +4523,10 @@
      <syllabic>middle</syllabic>
      <text>preen</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -5367,6 +5387,10 @@
      <syllabic>end</syllabic>
      <text>ver</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>vêr</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 8 ==============-->
@@ -5614,6 +5638,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>do_ao</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>dual</text>
     </lyric>
    </note>
    <note>
@@ -6471,6 +6499,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>preen</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
     </lyric>
    </note>
    <note>
@@ -8218,6 +8250,10 @@
      <syllabic>middle</syllabic>
      <text>preen</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -9418,6 +9454,10 @@
      <syllabic>middle</syllabic>
      <text>preen</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -10110,6 +10150,10 @@
      <syllabic>single</syllabic>
      <text>sol</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>sól</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -10565,6 +10609,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>do_ao</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>dual</text>
     </lyric>
    </note>
    <note>
@@ -12019,6 +12067,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>vo</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>vô</text>
     </lyric>
    </note>
    <note>
@@ -14556,6 +14608,10 @@
      <syllabic>middle</syllabic>
      <text>preen</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15246,6 +15302,10 @@
      <syllabic>single</syllabic>
      <text>sol</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>sól</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -15701,6 +15761,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>do_ao</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>dual</text>
     </lyric>
    </note>
    <note>
@@ -17167,6 +17231,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>vo</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>vô</text>
     </lyric>
    </note>
    <note>
@@ -19703,6 +19771,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>preen</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>priem</text>
     </lyric>
    </note>
    <note>
