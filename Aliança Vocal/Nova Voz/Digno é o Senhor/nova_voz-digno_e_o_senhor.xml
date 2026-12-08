@@ -561,6 +561,10 @@
      <syllabic>middle</syllabic>
      <text>go_a</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gua</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P1, Measure: 8 ==============-->
@@ -1572,6 +1576,10 @@
      <syllabic>single</syllabic>
      <text>Seu</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>sse</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1655,6 +1663,10 @@
     <lyric number="1">
      <syllabic>single</syllabic>
      <text>seu</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>sseu</text>
     </lyric>
    </note>
    <note>
@@ -4040,6 +4052,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>á</text>
     </lyric>
    </note>
   </measure>
@@ -8647,6 +8663,10 @@
      <syllabic>end</syllabic>
      <text>ço</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>sso</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P2, Measure: 42 ==============-->
@@ -8700,6 +8720,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>go_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gua</text>
     </lyric>
    </note>
   </measure>
@@ -9641,6 +9665,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>á</text>
     </lyric>
    </note>
   </measure>
@@ -14881,6 +14909,10 @@
      <syllabic>end</syllabic>
      <text>ço</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>sso</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P3, Measure: 42 ==============-->
@@ -14934,6 +14966,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>go_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gua</text>
     </lyric>
    </note>
   </measure>
@@ -15876,6 +15912,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>á</text>
     </lyric>
    </note>
   </measure>
@@ -21112,6 +21152,10 @@
      <syllabic>end</syllabic>
      <text>ço</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>sso</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P4, Measure: 42 ==============-->
@@ -21165,6 +21209,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>go_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gua</text>
     </lyric>
    </note>
   </measure>
@@ -22109,6 +22157,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>á</text>
     </lyric>
    </note>
   </measure>
@@ -27419,6 +27471,10 @@
      <syllabic>end</syllabic>
      <text>ço</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>sso</text>
+    </lyric>
    </note>
   </measure>
   <!--============== Part: P5, Measure: 42 ==============-->
@@ -27472,6 +27528,10 @@
     <lyric number="1">
      <syllabic>middle</syllabic>
      <text>go_a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>middle</syllabic>
+     <text>gua</text>
     </lyric>
    </note>
   </measure>
@@ -28416,6 +28476,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>a</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>á</text>
     </lyric>
    </note>
   </measure>
