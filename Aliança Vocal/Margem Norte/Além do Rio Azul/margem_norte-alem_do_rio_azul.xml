@@ -308,6 +308,10 @@
      <syllabic>end</syllabic>
      <text>lém</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>lêm</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -527,6 +531,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>ro_e</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ruí</text>
     </lyric>
    </note>
    <note>
@@ -888,6 +896,10 @@
     <lyric number="1">
      <syllabic>end</syllabic>
      <text>te_e</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>end</syllabic>
+     <text>ti</text>
     </lyric>
    </note>
   </measure>
@@ -1319,6 +1331,10 @@
      <syllabic>begin</syllabic>
      <text>rio</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>rriu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -1584,6 +1600,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Ve</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
     </lyric>
    </note>
   </measure>
@@ -2236,6 +2256,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Ve</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
     </lyric>
    </note>
    <note>
@@ -3021,6 +3045,10 @@
      <syllabic>begin</syllabic>
      <text>fe</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>fê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3368,6 +3396,10 @@
      <syllabic>begin</syllabic>
      <text>jas</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>jjás</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3524,6 +3556,10 @@
      <syllabic>single</syllabic>
      <text>rio</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>rriu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -3624,6 +3660,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -4012,6 +4052,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -6099,6 +6143,10 @@
      <syllabic>begin</syllabic>
      <text>Ve</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -6928,6 +6976,10 @@
      <syllabic>begin</syllabic>
      <text>jas</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>jjás</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7084,6 +7136,10 @@
      <syllabic>single</syllabic>
      <text>rio</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>single</syllabic>
+     <text>rriu</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -7182,6 +7238,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -7574,6 +7634,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -9633,6 +9697,10 @@
      <syllabic>begin</syllabic>
      <text>Ve</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -10413,6 +10481,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -12430,6 +12502,10 @@
      <syllabic>begin</syllabic>
      <text>Ve</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -13213,6 +13289,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -15235,6 +15315,10 @@
      <syllabic>begin</syllabic>
      <text>Ve</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -16019,6 +16103,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
@@ -18041,6 +18129,10 @@
      <syllabic>begin</syllabic>
      <text>Ve</text>
     </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Vê</text>
+    </lyric>
    </note>
    <note>
     <pitch>
@@ -18824,6 +18916,10 @@
     <lyric number="1">
      <syllabic>begin</syllabic>
      <text>Mor</text>
+    </lyric>
+    <lyric name="pronunciation" number="2">
+     <syllabic>begin</syllabic>
+     <text>Mór</text>
     </lyric>
    </note>
   </measure>
