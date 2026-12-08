@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T03:46:14Z",
+  "lastUpdated": "2026-12-08T04:35:38Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -106,8 +106,8 @@
     "steve_green_abraca_a_cruz": {
       "author": "Steve Green",
       "xml": {
-        "size": 289948,
-        "hash": "d7246b324ec2b0532339be8e53f6858926eaa6069249e75720bfc88beac440a3"
+        "size": 293429,
+        "hash": "d47fce70cc99db4557271f27a415db242ef893445f990f7588c788ab32fd3d79"
       },
       "audio": {
         "size": 1612645,
