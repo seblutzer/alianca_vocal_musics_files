@@ -571,9 +571,9 @@
         }
       },
       "solistas" : {
-        "Eduardo Lutzer" : [ "B3", "B4" ],
-        "Dalva Lutzer" : [ "A2", "B4" ],
-        "Elisângela Modro" : [ "G3", "D5" ]
+        "Eduardo Lutzer" : [ "A2", "B4" ],
+        "Dalva Lutzer" : [ "G3", "D5" ],
+        "Elisângela Modro" : [ "B3", "B4" ]
       },
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
@@ -581,7 +581,7 @@
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-12-09 12:25:39"
+      "timestamp" : "2026-12-09 14:47:27"
     }
   }
 }
