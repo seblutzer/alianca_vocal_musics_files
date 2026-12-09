@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T14:47:50Z",
+  "lastUpdated": "2026-12-09T17:23:32Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -157,8 +157,8 @@
     "coral_jovem_do_rio_sonhos_sem_fim": {
       "author": "Coral Jovem do Rio",
       "xml": {
-        "size": 756854,
-        "hash": "6878fcd22248d4e2090ddaca3598ab2aed89a03a9f621574d9ae14f9a53788f2"
+        "size": 756651,
+        "hash": "888b3fbcd0cc8f5b92cfc4951b00a7d54d004126d891e031fac47e24b016b5c5"
       },
       "audio": {
         "size": 2115424,
@@ -167,8 +167,8 @@
       },
       "musicName": "Sonhos Sem Fim",
       "properties": {
-        "realDurationMin": "4.1028",
-        "offsetSeconds": "4.90"
+        "realDurationMin": "4.4170",
+        "offsetSeconds": "10.10"
       }
     },
     "cantata_experiencia_com_deus_usa-me,_renova-me_com_tal_qual_estou": {
