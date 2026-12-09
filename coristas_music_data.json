@@ -549,13 +549,38 @@
       "timestamp" : "2026-12-08 17:34:25"
     },
     "Coral Jovem do Rio - Sonhos Sem Fim" : {
-      "root" : null,
-      "mode" : null,
+      "root" : "C#",
+      "mode" : "major",
       "grupo" : "Aliança Vocal",
-      "ranges" : null,
-      "solistas" : null,
-      "voices" : null,
-      "timestamp" : "2026-12-08 20:22:23"
+      "ranges" : {
+        "Contralto" : {
+          "min" : "B3",
+          "max" : "E4"
+        },
+        "Soprano" : {
+          "min" : "B3",
+          "max" : "G#4"
+        },
+        "Baixo" : {
+          "min" : "E3",
+          "max" : "D4"
+        },
+        "Tenor" : {
+          "min" : "G#3",
+          "max" : "D4"
+        }
+      },
+      "solistas" : {
+        "Eduardo Lutzer" : [ "A2", "B3" ],
+        "Dalva Lutzer" : [ "A3", "A4" ]
+      },
+      "voices" : {
+        "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
+        "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
+        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
+      },
+      "timestamp" : "2026-12-09 06:09:16"
     }
   }
 }
