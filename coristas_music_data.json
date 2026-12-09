@@ -555,24 +555,25 @@
       "ranges" : {
         "Contralto" : {
           "min" : "B3",
-          "max" : "E4"
+          "max" : "B4"
         },
         "Soprano" : {
           "min" : "B3",
-          "max" : "G#4"
+          "max" : "D5"
         },
         "Baixo" : {
-          "min" : "E3",
+          "min" : "B2",
           "max" : "D4"
         },
         "Tenor" : {
-          "min" : "G#3",
-          "max" : "D4"
+          "min" : "B2",
+          "max" : "G4"
         }
       },
       "solistas" : {
-        "Eduardo Lutzer" : [ "A2", "B3" ],
-        "Dalva Lutzer" : [ "A3", "A4" ]
+        "Eduardo Lutzer" : [ "B3", "B4" ],
+        "Dalva Lutzer" : [ "A2", "B4" ],
+        "Elisângela Modro" : [ "G3", "D5" ]
       },
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
@@ -580,7 +581,7 @@
         "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
-      "timestamp" : "2026-12-09 06:09:16"
+      "timestamp" : "2026-12-09 08:26:18"
     }
   }
 }
