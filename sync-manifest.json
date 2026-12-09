@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T08:26:31Z",
+  "lastUpdated": "2026-12-09T12:25:59Z",
   "musics": {
     "som_e_louvor_o_lirio_ressurgiu": {
       "author": "Som e Louvor",
@@ -157,8 +157,8 @@
     "coral_jovem_do_rio_sonhos_sem_fim": {
       "author": "Coral Jovem do Rio",
       "xml": {
-        "size": 541141,
-        "hash": "a12a84fd4c7fb71178609ff65946a9f682356f90c912bf968669d4cd37a15b7f"
+        "size": 756854,
+        "hash": "df602571d4beaa96d0775b6cba0ed3dccf90904f2148eb3e707d2f7f2549082c"
       },
       "audio": {
         "size": 2115424,
@@ -167,7 +167,7 @@
       },
       "musicName": "Sonhos Sem Fim",
       "properties": {
-        "realDurationMin": "4.3952",
+        "realDurationMin": "4.2759",
         "offsetSeconds": "4.19"
       }
     },
