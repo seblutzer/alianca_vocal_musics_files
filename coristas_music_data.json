@@ -9,14 +9,6 @@
         "vozes_recomendadas" : [ "Mezzo-soprano", "Soprano", "Contralto" ],
         "vozes_possiveis" : [ "Tenor" ]
       },
-      "Eliseu" : {
-        "range_min" : "G2",
-        "range_max" : "G3",
-        "voz_calculada" : "Baixo",
-        "voz_atribuida" : "Tenor",
-        "vozes_recomendadas" : [ ],
-        "vozes_possiveis" : [ "Tenor", "Barítono", "Baixo" ]
-      },
       "Miria" : {
         "range_min" : "D3",
         "range_max" : "D5",
@@ -158,7 +150,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 06:46:11"
@@ -191,7 +183,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 14:46:32"
@@ -222,7 +214,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-07 20:03:32"
@@ -255,7 +247,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-07 23:16:40"
@@ -286,7 +278,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 05:16:25"
@@ -319,7 +311,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 03:45:57"
@@ -350,7 +342,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 13:47:26"
@@ -385,7 +377,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 16:07:48"
@@ -416,7 +408,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-07 22:50:24"
@@ -450,7 +442,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 05:37:30"
@@ -481,7 +473,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 06:23:00"
@@ -512,7 +504,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-11-29 05:26:37"
@@ -543,7 +535,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-08 17:34:25"
@@ -578,7 +570,7 @@
       "voices" : {
         "Soprano" : [ "Juci", "Kátia Vanessa", "Paloma" ],
         "Contralto" : [ "Miria", "Andréia", "Dalva Lutzer", "Elisângela Modro", "Suelene" ],
-        "Tenor" : [ "Eliseu", "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
+        "Tenor" : [ "Douglas Madoks", "Georgia", "Eduardo Lutzer" ],
         "Baixo" : [ "Jeremias", "João Paulo", "Alerson", "Willian Modro" ]
       },
       "timestamp" : "2026-12-11 06:56:29"
